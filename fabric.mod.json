@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox_monastery",
+  "version": "${version}",
+  "name": "Orthodox Monastery",
+  "description": "Decorative blocks and items inspired by Russian Orthodox monastery architecture and daily life.",
+  "authors": ["OpenAI"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["ru.orthodoxmonastery.OrthodoxMonastery"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

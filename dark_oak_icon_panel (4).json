@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "orthodox_monastery:block/dark_oak_icon_panel"
+  }
+}
